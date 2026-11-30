@@ -86,7 +86,9 @@
       "caption": "Lime app screenshot supplied by the site owner on 30 November 2026. The advertised offer is £4 off for the invited friend and £4 off for the referrer after the friend’s first ride. Rewards may vary by location. This is not proof of redemption.",
       "width": 1080,
       "height": 2424
-    }
+    },
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "invitation-reviewed"
   },
   {
     "slug": "forest",
@@ -150,7 +152,9 @@
         "label": "Forest help centre",
         "url": "https://help.forest.bike/en/"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "reward-unconfirmed"
   },
   {
     "slug": "voi",
@@ -216,7 +220,9 @@
         "label": "Voi help centre",
         "url": "https://www.voi.com/help"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "reward-unconfirmed"
   },
   {
     "slug": "uber",
@@ -279,7 +285,9 @@
         "label": "Uber promotion instructions",
         "url": "https://help.uber.com/riders/article/promotions-faqs?nodeId=29381cb1-32ba-453d-8351-333bee90d1a2"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "invitation-reviewed"
   },
   {
     "slug": "yonder",
@@ -343,7 +351,9 @@
         "label": "Yonder card information",
         "url": "https://www.yonder.com/"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "invitation-reviewed"
   },
   {
     "slug": "uber-eats",
@@ -404,7 +414,9 @@
         "label": "Uber Eats code instructions",
         "url": "https://help.uber.com/ubereats/stores/article/how-do-i-apply-a-promo-code?nodeId=314c9325-abcc-48be-b137-9f392a3def4c"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "invitation-reviewed"
   },
   {
     "slug": "eatclub",
@@ -454,7 +466,9 @@
         "label": "EatClub referral terms",
         "url": "https://eatclub.com.au/referrals-terms"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "invitation-reviewed"
   },
   {
     "slug": "gopuff",
@@ -517,7 +531,9 @@
         "label": "Gopuff UK referral help",
         "url": "https://help.gopuff.com/en_GB/articles/payments-coupons-and-discounts-uk/whats-your-referral-program/65e618c60cd4d01280329e8a"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "invitation-reviewed"
   },
   {
     "slug": "octopus-energy",
@@ -576,7 +592,9 @@
         "label": "Octopus referral information",
         "url": "https://octopus.energy/blog/octopus-referrals/"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "invitation-reviewed"
   },
   {
     "slug": "lebara",
@@ -637,7 +655,9 @@
         "label": "Lebara referral programme",
         "url": "https://www.lebara.co.uk/en/how-to-refer-and-earn.html"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "invitation-reviewed"
   },
   {
     "slug": "binance",
@@ -687,7 +707,9 @@
         "label": "FCA crypto promotion guidance",
         "url": "https://www.fca.org.uk/investsmart/investing-crypto"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "no-visitor-bonus"
   },
   {
     "slug": "wise",
@@ -744,7 +766,9 @@
         "label": "Wise cashback-invite help",
         "url": "https://wise.com/help/articles/6N8EthIMFe2OM3bMb4Za0c/how-does-the-cashback-invite-program-work"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "reward-unconfirmed"
   },
   {
     "slug": "monzo",
@@ -804,7 +828,9 @@
         "label": "Monzo variable referral terms",
         "url": "https://monzo.com/legal/files/referral-variable-reward-scheme/monzo-referral-variable-reward-scheme-1.2.pdf"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "invitation-reviewed"
   },
   {
     "slug": "plum",
@@ -869,7 +895,9 @@
         "label": "Plum link-attribution instructions",
         "url": "https://help.withplum.com/en/articles/9853003-referrals-how-to-invite"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "no-visitor-bonus"
   },
   {
     "slug": "jp-morgan-personal-investing",
@@ -936,7 +964,9 @@
         "label": "Personal Mention Me invitation",
         "url": "https://jpmorgan-personal-investing.mention-me.com/m/ol/jo1qahpo-brendon-ward"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "invitation-reviewed"
   },
   {
     "slug": "etoro",
@@ -995,6 +1025,8 @@
         "label": "eToro official referral terms",
         "url": "https://www.etoro.com/customer-service/terms-conditions/"
       }
-    ]
+    ],
+    "modifiedAt": "2026-11-30",
+    "evidenceStatus": "no-visitor-bonus"
   }
 ]

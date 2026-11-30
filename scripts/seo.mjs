@@ -44,6 +44,7 @@ export function guideSchema({ o, live, site, absolute, route, title, description
   }, ...(live ? [{
     '@context': 'https://schema.org', '@type': 'Article', '@id': `${canonical}#guide`,
     headline: title, description, inLanguage: 'en-GB',
+    ...(o.modifiedAt ? { dateModified: o.modifiedAt } : {}),
     mainEntityOfPage: { '@id': `${canonical}#webpage` },
     about: { '@type': 'Thing', name: o.name },
     citation: o.sourceUrl,

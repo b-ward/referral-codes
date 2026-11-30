@@ -24,6 +24,11 @@ Edit `content/offers.json`. The owner supplied invitations on 18 November 2026. 
 - `code`: only a supplied manually redeemable code. Forest, Uber Eats and Yonder have codes. Identifiers inside other links are not assumed redeemable. `codeInstructions` can specify checkout rather than sign-up use.
 - `reward`, `eligibility`, `terms`: the actual invitation's reward, caps, requirements, fees and deadlines. Do not copy another person's offer.
 - `checkedAt`: the date invitation details were reviewed, not a rolling build date or proof of redemption.
+- `modifiedAt`: the date of the last meaningful guide content change, used for sitemap `lastmod` and Article `dateModified`. Update it when offer content or its shared guide template changes; do not update it just for a rebuild or confuse it with an offer check date.
+- `evidenceStatus`: `invitation-reviewed`, `reward-unconfirmed` or `no-visitor-bonus`. These labels describe the evidence, not a successful redemption. Keep the detailed research notes and per-offer check dates current.
+- `reportEmail` in `content/site.json` is the explicitly approved public address for offer corrections. Report links open the visitor's email app; there is no new form backend.
+
+The Food, Home and Money category pages use the same live offer data as the directory. General help content and its meaningful-change date are maintained in `scripts/editorial.mjs`; update `editorialModifiedAt` when changing that content, the homepage, category templates or other shared information pages. The transport comparison remains at `/categories/transport/`. Builds validate all local HTML links, fragments and asset references, so missing evidence images or broken destinations fail CI and deployment.
 - `expiresAt`: optional known expiry (`YYYY-MM-DD`, inclusive UTC). Expired offers lose claim actions and leave the public listing/sitemap on the next build.
 - `status`: `pending`, `active` or `paused`. Active requires a code/link, reward, eligibility, check date and terms.
 - `steps`, `context`, `tip`, `sourceUrl`: keep each guide specific and supported by the provider's information. Review against the actual invitation before launch.

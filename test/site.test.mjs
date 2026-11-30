@@ -6,6 +6,8 @@ import { build, validate, isLive, root } from '../scripts/build.mjs';
 import { currentPromotion } from '../scripts/seo.mjs';
 import { createHash } from 'node:crypto';
 import vm from 'node:vm';
+import { checkOutput } from '../scripts/check-output.mjs';
+import { writeFile } from 'node:fs/promises';
 
 const offers = JSON.parse(await readFile(path.join(root, 'content/offers.json'), 'utf8'));
 const preview = JSON.parse(await readFile(path.join(root, 'content/site.json'), 'utf8'));
@@ -147,6 +149,45 @@ test('transport comparison respects offer availability and project paths', async
   assert.match(await f.html('about/index.html'), /id="how-we-check"/);
 });
 
+test('category and help pages show only live offers, evidence and public correction links', async t => {
+  const f = await fixture(t, { ...liveSite, basePath: '/project', reportEmail: 'reports@example.com' });
+  const home = await f.html('index.html');
+  assert.match(home, /<h1>UK referral codes/);
+  assert.doesNotMatch(home, /Details reviewed/);
+  assert.match(home, /datetime="2026-11-18"/);
+  assert.match(home, /datetime="2026-11-30"/);
+  assert.match(home, /Reward amount unconfirmed/);
+  for (const category of ['food', 'home', 'money']) {
+    const html = await f.html(`categories/${category}/index.html`);
+    assert.match(html, /href="\/project\/learn\/referral-eligibility-checklist\/"/);
+    assert.doesNotMatch(html, /href="\/project\/guide\/(?:eatclub|binance)\/"/);
+    assert.match(await f.html('sitemap.xml'), new RegExp(`/project/categories/${category}/`));
+  }
+  assert.match(await f.html('guide/lime/index.html'), /mailto:reports@example.com\?subject=Outdated%20offer%3A%20Lime/);
+  assert.match(await f.html('learn/missing-referral-reward/index.html'), /official support/);
+  assert.match(await f.html('learn/referral-links-vs-promo-codes/index.html'), /not proof/);
+});
+
+test('sitemap modification dates remain stable on a rebuild without content changes', async t => {
+  const f = await fixture(t, liveSite);
+  const first = await f.html('sitemap.xml');
+  await build({ site: liveSite, offers, outDir: f.outDir, now: new Date(now.valueOf() + 86400000) });
+  assert.equal(await f.html('sitemap.xml'), first);
+  assert.match(first, /<lastmod>2026-11-30<\/lastmod>/);
+  const article = structuredData(await f.html('guide/lime/index.html')).find(item => item['@type'] === 'Article');
+  assert.equal(article.dateModified, '2026-11-30');
+});
+
+test('build output checks fail for missing evidence and broken local fragments', async t => {
+  const f = await fixture(t);
+  await rm(path.join(f.outDir, 'evidence/lime-referral-offer-2026-11-30.png'));
+  await assert.rejects(checkOutput(f.outDir), /missing local link or asset/);
+  await writeFile(path.join(f.outDir, 'evidence/lime-referral-offer-2026-11-30.png'), 'fixture');
+  const home = await f.html('index.html');
+  await writeFile(path.join(f.outDir, 'index.html'), `${home}<a href="/about/#absent-section">Broken link</a>`);
+  await assert.rejects(checkOutput(f.outDir), /missing fragment/);
+});
+
 test('the new brand and descriptive search headings appear across every page', async t => {
   const f = await fixture(t, liveSite);
   const titles = new Set();
@@ -162,7 +203,7 @@ test('the new brand and descriptive search headings appear across every page', a
     assert.ok(!descriptions.has(description), `duplicate description: ${file}`);
     titles.add(title); descriptions.add(description);
   }
-  assert.match(await f.html('index.html'), /<h1>Referral codes\./);
+  assert.match(await f.html('index.html'), /<h1>UK referral codes/);
   assert.match(await f.html('guide/lime/index.html'), /<title>Lime referral code UK: £4 off a ride \| SignUp Sidekick<\/title>/);
 });
 
