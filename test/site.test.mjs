@@ -149,7 +149,7 @@ test('the new brand and descriptive search headings appear across every page', a
     titles.add(title); descriptions.add(description);
   }
   assert.match(await f.html('index.html'), /<h1>Referral codes\./);
-  assert.match(await f.html('guide/lime/index.html'), /<title>Lime referral code UK: £4 ride credit \| SignUp Sidekick<\/title>/);
+  assert.match(await f.html('guide/lime/index.html'), /<title>Lime referral code UK: £4 off a ride \| SignUp Sidekick<\/title>/);
 });
 
 test('answer summaries explain link versus code and keep reward limits visible in HTML', async t => {
@@ -160,7 +160,7 @@ test('answer summaries explain link versus code and keep reward limits visible i
   assert.match(forest, /does not specify an amount/);
   const lime = await f.html('guide/lime/index.html');
   assert.match(lime, /no manually redeemable code is provided/);
-  assert.match(lime, /£4 ride credit/);
+  assert.match(lime, /£4 off a ride/);
   assert.match(lime, /Do existing Lime riders qualify/);
   const uber = await f.html('guide/uber/index.html');
   assert.match(uber, /first five rides, capped at £5 off each ride/);

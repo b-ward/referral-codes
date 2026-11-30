@@ -5,7 +5,7 @@
     "mark": "li",
     "category": "Travel",
     "description": "A little help with your next ride across town.",
-    "intro": "Get £4 ride credit with this Lime referral invitation. Open the link on your phone before you create an account, then check the offer and qualifying conditions shown by Lime.",
+    "intro": "Looking for a Lime referral code in the UK? This personal invitation advertises £4 off for a new rider. Open the referral link before creating your account and check the offer shown by Lime for your location.",
     "context": "Lime uses referral links to connect an invitation with a new account. Open the invitation before signing up, then check the offer displayed by Lime. Rewards and availability can differ by location.",
     "steps": [
       "Open the personal referral link on the phone you will use for Lime.",
@@ -18,27 +18,45 @@
     "status": "active",
     "code": "",
     "referralUrl": "https://lime.bike/referral_signin/RHF7BLB",
-    "reward": "£4 ride credit",
+    "reward": "£4 off a ride",
     "eligibility": "New accounts through the referral link; location conditions apply.",
     "terms": [
-      "The personal invitation shared on 18 November 2026 advertises £4 ride credit.",
-      "Lime’s referral help says a referred rider must create a new account through the link and ride within 60 days for the referral bonus to qualify.",
-      "Check the invitation and app for the credit’s expiry and local availability before riding. The invite has not been independently redeemed by this site."
+      "The Lime app screenshot supplied by the site owner on 30 November 2026 advertises £4 off for the invited friend and £4 off for the referrer after the friend’s first ride. It is evidence of the advertised offer, not a completed redemption.",
+      "Lime’s general referral terms require the referred person to create a new account through the referral link and take a ride within 60 days of signing up for the referrer’s bonus to qualify.",
+      "Lime says earned referral bonus coupons appear under Promos, apply to the next ride and expire 60 days after they are earned. Check the invited rider’s offer separately for its own expiry and conditions.",
+      "Only one coupon can be redeemed per ride. Coupons cannot be split across rides, and unused coupon value is lost. Coupons are non-transferable, cannot be resold and may not be combined with other offers or benefits.",
+      "Referral rewards vary by location and may not be available in every city. Lime limits each existing rider to 40 referrals. The provider’s current invitation and terms take precedence."
     ],
-    "checkedAt": "2026-11-18",
+    "checkedAt": "2026-11-30",
     "expiresAt": "",
     "questions": [
       [
         "How much is the Lime referral reward?",
-        "The personal Lime invitation supplied on 18 November 2026 advertises £4 ride credit. Open the invitation before creating an account and check the reward and conditions shown by Lime for your location."
+        "The supplied Lime app screenshot advertises £4 off for the invited friend and £4 off for the referrer after the friend’s first ride. This is an advertised invitation, not an independently tested redemption; check the offer in Lime for your location."
       ],
       [
         "Can a Lime referral code be entered manually?",
-        "This page provides a Lime referral link, not a confirmed manually redeemable code. Use the invitation link before creating an account. Do not assume the identifier in the URL can be typed into a promo field."
+        "This invitation uses https://lime.bike/referral_signin/RHF7BLB. Open that link before creating your account. RHF7BLB is the identifier in the invitation URL; this site has not verified it as a code you can enter manually in a promo field."
       ],
       [
         "Do existing Lime riders qualify?",
-        "This invitation is for new accounts created through the referral link. Lime’s referral help says the referred rider must take a ride within 60 days for the referral bonus to qualify; local availability and invitation conditions still apply."
+        "Lime’s general referral terms require a new account created through the referral link. This invitation is not presented as a discount for existing accounts."
+      ],
+      [
+        "When does the referrer receive the £4 reward?",
+        "The supplied invitation says the referrer gets £4 off after the invited friend’s first ride. Lime’s general terms require that ride within 60 days of the friend signing up. No exact processing time is promised here."
+      ],
+      [
+        "When does the invited rider receive the discount?",
+        "The supplied invitation advertises £4 off when the friend joins Lime. Open the referral link before signing up and check the reward and its conditions in the app before paying for a ride. This site has not independently verified the crediting time."
+      ],
+      [
+        "Can unused Lime referral credit carry over to another ride?",
+        "Lime’s general terms say a coupon cannot be split across multiple rides and any unused value is lost. Only one coupon can be used per ride. Check the conditions of the coupon shown in your account."
+      ],
+      [
+        "What should I check if the Lime referral does not work?",
+        "Confirm that you created a new account through the invitation, that your city is eligible and that the reward has not expired. Rewards can vary by location, and existing riders have a 40-referral limit. If an eligible reward is missing, contact Lime through its official support."
       ]
     ],
     "claim": {
@@ -50,16 +68,25 @@
       "check": "Check the offer and its expiry in Lime before unlocking a bike or scooter."
     },
     "research": {
-      "label": "Personal invite + provider instructions",
-      "note": "The £4 amount comes from the supplied referral invitation. Lime confirms link-based new-account attribution and a qualifying first ride within 60 days; the invitation has not been redeemed as a test.",
-      "checkedAt": "2026-11-18"
+      "label": "Lime app screenshot + official referral terms",
+      "note": "The £4 amounts are supported by the Lime app screenshot supplied by the site owner on 30 November 2026. The screenshot does not display the invitation URL or prove redemption. The linked invitation is supplied separately by the owner. Lime’s official help page was reviewed on the same date for general eligibility, coupon restrictions and referral limits.",
+      "checkedAt": "2026-11-30"
     },
     "sources": [
       {
         "label": "Lime referral help",
         "url": "https://help.li.me/hc/en-gb/articles/115004746987-Does-Lime-have-a-referral-program"
       }
-    ]
+    ],
+    "rewardSummary": "The Lime app screenshot supplied on 30 November 2026 advertises £4 off for the invited friend and £4 off for the referrer after the friend takes their first ride. The invitation has not been independently redeemed by this site.",
+    "referrerReward": "£4 off after the invited friend takes their first ride, subject to Lime’s conditions.",
+    "evidence": {
+      "file": "/evidence/lime-referral-offer-2026-11-30.png",
+      "alt": "Lime app referral screen advertising £4 off for an invited friend and £4 off for the referrer after the friend’s first ride.",
+      "caption": "Lime app screenshot supplied by the site owner on 30 November 2026. The advertised offer is £4 off for the invited friend and £4 off for the referrer after the friend’s first ride. Rewards may vary by location. This is not proof of redemption.",
+      "width": 1080,
+      "height": 2424
+    }
   },
   {
     "slug": "forest",
