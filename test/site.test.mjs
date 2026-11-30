@@ -133,6 +133,20 @@ test('explicit build configurations are isolated from hosting environment variab
 
 const structuredData = html => JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
 
+test('transport comparison respects offer availability and project paths', async t => {
+  const data = structuredClone(offers);
+  data.find(o => o.slug === 'forest').status = 'paused';
+  const f = await fixture(t, { ...liveSite, basePath: '/project' }, data);
+  const html = await f.html('categories/transport/index.html');
+  assert.match(html, /href="\/project\/guide\/lime\/"/);
+  assert.doesNotMatch(html, /href="\/project\/guide\/forest\/"/);
+  assert.match(html, /href="\/project\/about\/#how-we-check"/);
+  const collection = structuredData(html).find(item => item['@type'] === 'CollectionPage');
+  assert.equal(collection.mainEntity.itemListElement.length, 2);
+  assert.match(await f.html('sitemap.xml'), /https:\/\/example.com\/project\/categories\/transport\//);
+  assert.match(await f.html('about/index.html'), /id="how-we-check"/);
+});
+
 test('the new brand and descriptive search headings appear across every page', async t => {
   const f = await fixture(t, liveSite);
   const titles = new Set();
