@@ -5,80 +5,99 @@
     "mark": "li",
     "category": "Travel",
     "description": "A little help with your next ride across town.",
-    "intro": "Looking for a Lime referral code in the UK? This personal invitation advertises £4 off for a new rider. Open the referral link before creating your account and check the offer shown by Lime for your location.",
-    "context": "Lime uses referral links to connect an invitation with a new account. Open the invitation before signing up, then check the offer displayed by Lime. Rewards and availability can differ by location.",
+    "intro": "Use Lime referral code RHF7BLB for £4 off one ride on an eligible new account. You can enter it after signing up: open Wallet → Promos → Add Promo. The site owner tested this route on 1 December 2026 and received the £4 coupon.",
+    "context": "The site owner created a new Lime account and added RHF7BLB after signing up on 1 December 2026. The supplied screenshots show code entry and a £4-off-one-ride coupon. This confirms coupon issuance in that test, not a completed discounted ride or eligibility for every account. The personal invitation link remains another way to join.",
     "steps": [
-      "Open the personal referral link on the phone you will use for Lime.",
-      "Follow Lime’s instructions to create your account and review the invitation terms.",
-      "Check the reward in the app before you ride, including its expiry and any first-ride deadline."
+      "Create a new Lime account, or open the new account you have just created. This is the account type used in the site owner’s test.",
+      "Open the side menu in the Lime app and select Wallet.",
+      "Under Promos and referrals, tap Promos, then Add Promo.",
+      "Enter RHF7BLB exactly and tap Add. Lime’s help page calls this button Save; the supplied app screenshot shows Add.",
+      "Return to Promos and confirm that a £4 off one ride coupon is listed. Check its expiry and conditions before starting a ride."
     ],
-    "tip": "Keep the invitation open until you have followed its sign-up instructions. A regular app download may not attach the referral.",
+    "tip": "Already signed up? The code worked after account creation in the site owner’s new-account test. If the £4 coupon is already present, do not add it again. This test does not establish eligibility for established accounts or riders who have already taken rides.",
     "sourceUrl": "https://help.li.me/hc/en-gb/articles/115004746987-Does-Lime-have-a-referral-program",
     "sourceLabel": "Lime’s referral help",
     "status": "active",
-    "code": "",
+    "code": "RHF7BLB",
     "referralUrl": "https://lime.bike/referral_signin/RHF7BLB",
     "reward": "£4 off a ride",
-    "eligibility": "New accounts through the referral link; location conditions apply.",
+    "eligibility": "Eligible new Lime accounts; code accepted after sign-up in the owner’s test. Location and promotion conditions apply.",
     "terms": [
-      "The Lime app screenshot supplied by the site owner on 30 November 2026 advertises £4 off for the invited friend and £4 off for the referrer after the friend’s first ride. It is evidence of the advertised offer, not a completed redemption.",
-      "Lime’s general referral terms require the referred person to create a new account through the referral link and take a ride within 60 days of signing up for the referrer’s bonus to qualify.",
+      "The site owner tested RHF7BLB on a newly created account on 1 December 2026. The code was added after sign-up, and the supplied Promos screenshot shows up to £4 off one ride. It displays 30 January 2027 as the expiry for that account’s coupon; check your own coupon rather than treating this as the offer’s universal end date.",
+      "Lime’s official referral help describes the link-based route and a qualifying ride within 60 days for the referrer’s bonus. Separately, the site owner’s new-account test confirms manual code acceptance after sign-up. This test does not confirm a completed ride or a reward paid to the referrer.",
       "Lime says earned referral bonus coupons appear under Promos, apply to the next ride and expire 60 days after they are earned. Check the invited rider’s offer separately for its own expiry and conditions.",
       "Only one coupon can be redeemed per ride. Coupons cannot be split across rides, and unused coupon value is lost. Coupons are non-transferable, cannot be resold and may not be combined with other offers or benefits.",
       "Referral rewards vary by location and may not be available in every city. Lime limits each existing rider to 40 referrals. The provider’s current invitation and terms take precedence."
     ],
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
     "expiresAt": "",
     "questions": [
       [
-        "How much is the Lime referral reward?",
-        "The supplied Lime app screenshot advertises £4 off for the invited friend and £4 off for the referrer after the friend’s first ride. This is an advertised invitation, not an independently tested redemption; check the offer in Lime for your location."
+        "What is the Lime referral code?",
+        "The Lime referral code is RHF7BLB. On an eligible new account, open the side menu → Wallet → Promos → Add Promo, enter RHF7BLB and tap Add (or Save). Check for the £4 off one ride coupon before riding."
       ],
       [
-        "Can a Lime referral code be entered manually?",
-        "This invitation uses https://lime.bike/referral_signin/RHF7BLB. Open that link before creating your account. RHF7BLB is the identifier in the invitation URL; this site has not verified it as a code you can enter manually in a promo field."
+        "Can I add the Lime referral code after signing up?",
+        "Yes: the site owner added RHF7BLB after creating a new account on 1 December 2026 and received a £4-off-one-ride coupon. This first-hand test does not establish that the code works for established accounts or accounts with previous rides."
+      ],
+      [
+        "Where do I enter RHF7BLB?",
+        "In the Lime app, open the side menu, choose Wallet, then Promos under Promos and referrals. Tap Add Promo, enter RHF7BLB and tap Add. Lime’s official help uses the label Save for the final button."
+      ],
+      [
+        "How much is the Lime referral reward?",
+        "The tested new account received a coupon for up to £4 off one ride. The earlier invitation advertises £4 off for the referrer after the friend’s first ride. Coupon issuance was tested; a completed discounted ride and the referrer’s reward were not."
       ],
       [
         "Do existing Lime riders qualify?",
-        "Lime’s general referral terms require a new account created through the referral link. This invitation is not presented as a discount for existing accounts."
+        "The manual code was tested on a newly created account after sign-up, not on an established rider’s account. Do not assume that an account with previous rides is eligible. Lime’s location, new-customer and promotion conditions still apply."
       ],
       [
         "When does the referrer receive the £4 reward?",
-        "The supplied invitation says the referrer gets £4 off after the invited friend’s first ride. Lime’s general terms require that ride within 60 days of the friend signing up. No exact processing time is promised here."
+        "The invitation says the referrer receives £4 off after the friend’s first ride, subject to Lime’s general terms. The test recorded here stops at the new rider receiving a coupon; it does not verify the referrer’s payout or timing."
       ],
       [
-        "When does the invited rider receive the discount?",
-        "The supplied invitation advertises £4 off when the friend joins Lime. Open the referral link before signing up and check the reward and its conditions in the app before paying for a ride. This site has not independently verified the crediting time."
+        "When does the £4 Lime coupon expire?",
+        "The coupon in the 1 December 2026 screenshot expires on 30 January 2027. That is the tested account’s coupon expiry, not a universal deadline for this referral. Read the expiry shown under Promos on your own account."
       ],
       [
         "Can unused Lime referral credit carry over to another ride?",
-        "Lime’s general terms say a coupon cannot be split across multiple rides and any unused value is lost. Only one coupon can be used per ride. Check the conditions of the coupon shown in your account."
+        "Lime’s general terms say a coupon cannot be split across multiple rides and unused value is lost. Only one coupon can be used per ride. The supplied Promos screenshot also states that unused promotional value does not carry over."
       ],
       [
-        "What should I check if the Lime referral does not work?",
-        "Confirm that you created a new account through the invitation, that your city is eligible and that the reward has not expired. Rewards can vary by location, and existing riders have a 40-referral limit. If an eligible reward is missing, contact Lime through its official support."
+        "What if the Lime code does not work?",
+        "Check that you entered RHF7BLB correctly under Wallet → Promos → Add Promo. Confirm your account and location are eligible, and check whether the coupon is already present. Some promotions have limits or are restricted to new riders. Use Lime’s official support if the code is rejected or an eligible coupon does not apply."
       ]
     ],
     "claim": {
-      "primary": "link",
+      "primary": "code",
       "label": "Open Lime invitation",
-      "method": "Link before sign-up",
-      "mobile": "Open this invitation on your phone before creating your Lime account. Install the app if prompted, then finish the invitation’s sign-up flow.",
-      "desktop": "Scan the QR code with your phone, or copy this invitation link to your phone. Use the invitation rather than a separate app-store download.",
-      "check": "Check the offer and its expiry in Lime before unlocking a bike or scooter."
+      "method": "Enter RHF7BLB in Wallet → Promos → Add Promo",
+      "mobile": "Create a new Lime account, then open the side menu → Wallet → Promos → Add Promo. Enter RHF7BLB and tap Add (or Save). Return to Promos to check the £4 coupon.",
+      "desktop": "Copy RHF7BLB and enter it in the Lime app on your phone under Wallet → Promos → Add Promo. You can also open the personal invitation link on your phone.",
+      "check": "Confirm that the £4 off one ride coupon is listed under Promos, and check its expiry before riding.",
+      "codeNote": "Tested after sign-up on a new account on 1 December 2026: enter this code under Wallet → Promos → Add Promo."
     },
     "research": {
-      "label": "Lime app screenshot + official referral terms",
-      "note": "The £4 amounts are supported by the Lime app screenshot supplied by the site owner on 30 November 2026. The screenshot does not display the invitation URL or prove redemption. The linked invitation is supplied separately by the owner. Lime’s official help page was reviewed on the same date for general eligibility, coupon restrictions and referral limits.",
-      "checkedAt": "2026-11-30"
+      "label": "Code accepted; £4 coupon shown in owner’s test",
+      "note": "First-hand test reported by the site owner on 1 December 2026: a new account was created, RHF7BLB was entered manually after sign-up, and a £4-off-one-ride coupon appeared. The published screenshots show the code-entry screen and the coupon, including its account-specific expiry. These are owner-supplied app evidence, not an independent audit or proof of a completed ride. Lime’s help pages support the general promo-entry process and referral rules.",
+      "checkedAt": "2026-12-01"
     },
     "sources": [
       {
         "label": "Lime referral help",
         "url": "https://help.li.me/hc/en-gb/articles/115004746987-Does-Lime-have-a-referral-program"
+      },
+      {
+        "label": "Lime: applying promos to your account",
+        "url": "https://help.li.me/hc/en-us/articles/115004746927-Applying-promos-to-your-account"
+      },
+      {
+        "label": "Lime: troubleshooting promo codes",
+        "url": "https://help.li.me/hc/en-us/articles/115004914948-My-promo-code-didn-t-work"
       }
     ],
-    "rewardSummary": "The Lime app screenshot supplied on 30 November 2026 advertises £4 off for the invited friend and £4 off for the referrer after the friend takes their first ride. The invitation has not been independently redeemed by this site.",
+    "rewardSummary": "Lime code RHF7BLB was accepted after new-account sign-up in the site owner’s test on 1 December 2026. The supplied Promos screenshot shows a coupon for up to £4 off one ride. A discounted ride and the referrer’s payout have not been tested.",
     "referrerReward": "£4 off after the invited friend takes their first ride, subject to Lime’s conditions.",
     "evidence": {
       "file": "/evidence/lime-referral-offer-2026-11-30.png",
@@ -87,8 +106,25 @@
       "width": 1080,
       "height": 2424
     },
-    "modifiedAt": "2026-11-30",
-    "evidenceStatus": "invitation-reviewed"
+    "modifiedAt": "2026-12-01",
+    "evidenceStatus": "coupon-added",
+    "codeInstructions": "After creating a new Lime account, open the side menu → Wallet → Promos → Add Promo, enter RHF7BLB and tap Add (or Save). Check that the £4 coupon appears before riding.",
+    "evidenceImages": [
+      {
+        "file": "/evidence/lime-add-promo-rhf7blb-2026-12-01.jpg",
+        "alt": "Lime Add Promo screen with referral code RHF7BLB entered and the Add button visible.",
+        "caption": "Code-entry screen supplied by the site owner on 1 December 2026. RHF7BLB was entered after creating the new account; tap Add to submit it.",
+        "width": 1120,
+        "height": 2424
+      },
+      {
+        "file": "/evidence/lime-four-pound-coupon-2026-12-01.jpg",
+        "alt": "Lime Promos screen showing a coupon for up to £4 off one ride, expiring 30 January 2027.",
+        "caption": "Coupon screenshot supplied by the site owner after the new-account code test on 1 December 2026. It shows up to £4 off one ride and that account’s 30 January 2027 expiry. It does not show a completed ride.",
+        "width": 1120,
+        "height": 2424
+      }
+    ]
   },
   {
     "slug": "forest",
@@ -153,7 +189,7 @@
         "url": "https://help.forest.bike/en/"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "reward-unconfirmed"
   },
   {
@@ -221,7 +257,7 @@
         "url": "https://www.voi.com/help"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "reward-unconfirmed"
   },
   {
@@ -286,7 +322,7 @@
         "url": "https://help.uber.com/riders/article/promotions-faqs?nodeId=29381cb1-32ba-453d-8351-333bee90d1a2"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "invitation-reviewed"
   },
   {
@@ -352,7 +388,7 @@
         "url": "https://www.yonder.com/"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "invitation-reviewed"
   },
   {
@@ -415,7 +451,7 @@
         "url": "https://help.uber.com/ubereats/stores/article/how-do-i-apply-a-promo-code?nodeId=314c9325-abcc-48be-b137-9f392a3def4c"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "invitation-reviewed"
   },
   {
@@ -467,7 +503,7 @@
         "url": "https://eatclub.com.au/referrals-terms"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "invitation-reviewed"
   },
   {
@@ -532,7 +568,7 @@
         "url": "https://help.gopuff.com/en_GB/articles/payments-coupons-and-discounts-uk/whats-your-referral-program/65e618c60cd4d01280329e8a"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "invitation-reviewed"
   },
   {
@@ -593,7 +629,7 @@
         "url": "https://octopus.energy/blog/octopus-referrals/"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "invitation-reviewed"
   },
   {
@@ -656,7 +692,7 @@
         "url": "https://www.lebara.co.uk/en/how-to-refer-and-earn.html"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "invitation-reviewed"
   },
   {
@@ -708,7 +744,7 @@
         "url": "https://www.fca.org.uk/investsmart/investing-crypto"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "no-visitor-bonus"
   },
   {
@@ -767,7 +803,7 @@
         "url": "https://wise.com/help/articles/6N8EthIMFe2OM3bMb4Za0c/how-does-the-cashback-invite-program-work"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "reward-unconfirmed"
   },
   {
@@ -829,7 +865,7 @@
         "url": "https://monzo.com/legal/files/referral-variable-reward-scheme/monzo-referral-variable-reward-scheme-1.2.pdf"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "invitation-reviewed"
   },
   {
@@ -896,7 +932,7 @@
         "url": "https://help.withplum.com/en/articles/9853003-referrals-how-to-invite"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "no-visitor-bonus"
   },
   {
@@ -965,7 +1001,7 @@
         "url": "https://jpmorgan-personal-investing.mention-me.com/m/ol/jo1qahpo-brendon-ward"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "invitation-reviewed"
   },
   {
@@ -1026,7 +1062,7 @@
         "url": "https://www.etoro.com/customer-service/terms-conditions/"
       }
     ],
-    "modifiedAt": "2026-11-30",
+    "modifiedAt": "2026-12-01",
     "evidenceStatus": "no-visitor-bonus"
   }
 ]

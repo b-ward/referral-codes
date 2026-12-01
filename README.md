@@ -18,14 +18,14 @@ Build output is `dist/`. Restart the preview after editing content.
 
 ## Offers
 
-Edit `content/offers.json`. The owner supplied invitations on 18 November 2026. There are 16 guides: 14 active invitations, plus inactive EatClub and Binance entries. Yonder is active with code `IZGYLZM`. Invitations have not been independently redeemed.
+Edit `content/offers.json`. The owner supplied invitations on 18 November 2026. There are 16 guides: 14 active invitations, plus inactive EatClub and Binance entries. Yonder is active with code `IZGYLZM`. Lime code RHF7BLB was tested by the owner after new-account sign-up on 1 December 2026: the code was accepted and a £4 coupon appeared. A discounted ride and the referrer’s reward were not tested. Other invitations have not been independently redeemed.
 
 - `referralUrl`: exact HTTPS personal URL, with all query parameters preserved.
-- `code`: only a supplied manually redeemable code. Forest, Uber Eats and Yonder have codes. Identifiers inside other links are not assumed redeemable. `codeInstructions` can specify checkout rather than sign-up use.
+- `code`: only a supplied manually redeemable code. Lime, Forest, Uber Eats and Yonder have codes. Lime’s code was confirmed through the owner’s in-app test. Identifiers inside other links are not assumed redeemable. `codeInstructions` can specify checkout rather than sign-up use.
 - `reward`, `eligibility`, `terms`: the actual invitation's reward, caps, requirements, fees and deadlines. Do not copy another person's offer.
 - `checkedAt`: the date invitation details were reviewed, not a rolling build date or proof of redemption.
 - `modifiedAt`: the date of the last meaningful guide content change, used for sitemap `lastmod` and Article `dateModified`. Update it when offer content or its shared guide template changes; do not update it just for a rebuild or confuse it with an offer check date.
-- `evidenceStatus`: `invitation-reviewed`, `reward-unconfirmed` or `no-visitor-bonus`. These labels describe the evidence, not a successful redemption. Keep the detailed research notes and per-offer check dates current.
+- `evidenceStatus`: `invitation-reviewed`, `reward-unconfirmed`, `no-visitor-bonus` or `coupon-added`. These labels describe the evidence: `coupon-added` means code acceptance and coupon issuance in an owner test, not a completed discounted ride or payout. Keep the detailed research notes and per-offer check dates current.
 - `reportEmail` in `content/site.json` is the explicitly approved public address for offer corrections. Report links open the visitor's email app; there is no new form backend.
 
 The Food, Home and Money category pages use the same live offer data as the directory. General help content and its meaningful-change date are maintained in `scripts/editorial.mjs`; update `editorialModifiedAt` when changing that content, the homepage, category templates or other shared information pages. The transport comparison remains at `/categories/transport/`. Builds validate all local HTML links, fragments and asset references, so missing evidence images or broken destinations fail CI and deployment.

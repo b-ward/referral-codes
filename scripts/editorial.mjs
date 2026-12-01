@@ -7,7 +7,7 @@ export const categories = [
 export const practicalGuides = [
   { slug: 'referral-links-vs-promo-codes', title: 'Referral links vs promo codes: which should you use?', description: 'Understand the difference between referral links and manually entered codes, and how to follow the sign-up route for an invitation.', sections: [
     ['A referral link carries the invitation', 'A referral link opens a provider’s website or app with an invitation identifier attached. Follow the provider’s flow before creating an account. Going straight to an app store or signing up separately may miss that invitation.'],
-    ['A promo code needs a confirmed place to enter it', 'A manually redeemable code is entered in a field specified by the provider. An identifier appearing at the end of a referral URL is not proof that it can be entered in a promo field. Use the claim instructions for the particular offer.'],
+    ['A promo code needs a confirmed place to enter it', 'A manually redeemable code is entered in a field specified by the provider. An identifier appearing at the end of a referral URL is not proof that it can be entered in a promo field. Use the claim instructions for the particular offer. For Lime, the site owner tested RHF7BLB after creating a new account: Wallet → Promos → Add Promo produced a £4 coupon on 1 December 2026.'],
     ['Check before committing', 'Confirm the reward, eligible account and qualifying conditions in the provider’s app or checkout before spending. An invitation may be limited to new customers or particular locations.']
   ], examples: ['lime', 'forest', 'uber-eats'] },
   { slug: 'missing-referral-reward', title: 'Referral reward missing? What to check first', description: 'A practical checklist for checking a missing referral reward, eligibility, deadlines and provider support without spending more unnecessarily.', sections: [
@@ -23,9 +23,10 @@ export const practicalGuides = [
   ], examples: ['octopus-energy', 'lebara', 'wise'] }
 ];
 
-export const editorialModifiedAt = '2026-11-30';
+export const editorialModifiedAt = '2026-12-01';
 
 export function evidenceLabel(offer) {
+  if (offer.evidenceStatus === 'coupon-added') return 'Code accepted; coupon issued in owner’s test';
   if (offer.evidenceStatus === 'reward-unconfirmed') return 'Reward amount unconfirmed';
   if (offer.evidenceStatus === 'no-visitor-bonus') return 'No visitor bonus confirmed';
   return 'Invitation details reviewed';

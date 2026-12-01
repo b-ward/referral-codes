@@ -22,6 +22,7 @@ async function fixture(t, site = preview, data = offers) {
 }
 
 test('supplied invitations are preserved and codes are not invented', () => {
+  assert.equal(offers.find(o => o.slug === 'lime').code, 'RHF7BLB');
   assert.equal(offers.find(o => o.slug === 'lime').referralUrl, 'https://lime.bike/referral_signin/RHF7BLB');
   assert.equal(offers.find(o => o.slug === 'forest').code, 'pi1pLj3a');
   assert.equal(offers.find(o => o.slug === 'uber').code, '');
@@ -75,7 +76,7 @@ test('invitation links are sponsored and codes remain selectable without JS', as
   assert.match(forest, /href="https:\/\/link.forest.me\/referral\/pi1pLj3a" rel="sponsored noopener"/);
   assert.match(forest, /readonly value="pi1pLj3a"/);
   assert.match(forest, /data-copy="pi1pLj3a" data-copy-kind="code"[^>]* hidden/);
-  assert.doesNotMatch(await f.html('guide/lime/index.html'), /data-copy-kind="code"/);
+  assert.match(await f.html('guide/lime/index.html'), /data-copy="RHF7BLB" data-copy-kind="code"/);
   assert.match(await f.html('guide/uber/index.html'), /Up to £5 off each ride/);
 });
 test('expired offers lose claim actions, index eligibility and sitemap entries', async t => {
@@ -135,6 +136,25 @@ test('explicit build configurations are isolated from hosting environment variab
 
 const structuredData = html => JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
 
+test('Lime manual code and first-hand coupon evidence replace the old link-only claims', async t => {
+  const f = await fixture(t, { ...liveSite, basePath: '/project' });
+  const html = await f.html('guide/lime/index.html');
+  assert.match(html, /<h1>Lime referral code RHF7BLB<\/h1>/);
+  assert.match(html, /readonly value="RHF7BLB"/);
+  assert.match(html, /Wallet → Promos → Add Promo/);
+  assert.match(html, /src="\/project\/evidence\/lime-add-promo-rhf7blb-2026-12-01.jpg"/);
+  assert.match(html, /src="\/project\/evidence\/lime-four-pound-coupon-2026-12-01.jpg"/);
+  assert.match(html, /coupon issuance/);
+  assert.match(html, /not a completed discounted ride/);
+  assert.doesNotMatch(html, /no manually redeemable code|not verified it as a code|This is a check of invitation details, not a test redemption/);
+  assert.match(await f.html('index.html'), /id="home-code-lime" readonly value="RHF7BLB"/);
+  assert.doesNotMatch(await f.html('categories/transport/index.html'), /No offer on this page has been independently redeemed/);
+  assert.doesNotMatch(html, /5549|Northern Approach|Screenshot_20261201-2042/);
+  const invalid = structuredClone(offers);
+  invalid.find(o => o.slug === 'lime').evidenceImages[0].width = 0;
+  assert.throws(() => validate(liveSite, invalid, now), /Invalid evidence asset for lime/);
+});
+
 test('transport comparison respects offer availability and project paths', async t => {
   const data = structuredClone(offers);
   data.find(o => o.slug === 'forest').status = 'paused';
@@ -155,7 +175,7 @@ test('category and help pages show only live offers, evidence and public correct
   assert.match(home, /<h1>UK referral codes/);
   assert.doesNotMatch(home, /Details reviewed/);
   assert.match(home, /datetime="2026-11-18"/);
-  assert.match(home, /datetime="2026-11-30"/);
+  assert.match(home, /datetime="2026-12-01"/);
   assert.match(home, /Reward amount unconfirmed/);
   for (const category of ['food', 'home', 'money']) {
     const html = await f.html(`categories/${category}/index.html`);
@@ -173,9 +193,9 @@ test('sitemap modification dates remain stable on a rebuild without content chan
   const first = await f.html('sitemap.xml');
   await build({ site: liveSite, offers, outDir: f.outDir, now: new Date(now.valueOf() + 86400000) });
   assert.equal(await f.html('sitemap.xml'), first);
-  assert.match(first, /<lastmod>2026-11-30<\/lastmod>/);
+  assert.match(first, /<lastmod>2026-12-01<\/lastmod>/);
   const article = structuredData(await f.html('guide/lime/index.html')).find(item => item['@type'] === 'Article');
-  assert.equal(article.dateModified, '2026-11-30');
+  assert.equal(article.dateModified, '2026-12-01');
 });
 
 test('build output checks fail for missing evidence and broken local fragments', async t => {
@@ -204,7 +224,7 @@ test('the new brand and descriptive search headings appear across every page', a
     titles.add(title); descriptions.add(description);
   }
   assert.match(await f.html('index.html'), /<h1>UK referral codes/);
-  assert.match(await f.html('guide/lime/index.html'), /<title>Lime referral code UK: £4 off a ride \| SignUp Sidekick<\/title>/);
+  assert.match(await f.html('guide/lime/index.html'), /<title>Lime referral code UK: RHF7BLB – £4 off a ride \| SignUp Sidekick<\/title>/);
 });
 
 test('answer summaries explain link versus code and keep reward limits visible in HTML', async t => {
@@ -214,7 +234,7 @@ test('answer summaries explain link versus code and keep reward limits visible i
   assert.match(forest, /<h1>Forest referral code<\/h1>/);
   assert.match(forest, /does not specify an amount/);
   const lime = await f.html('guide/lime/index.html');
-  assert.match(lime, /no manually redeemable code is provided/);
+  assert.match(lime, /The Lime referral code is RHF7BLB/);
   assert.match(lime, /£4 off a ride/);
   assert.match(lime, /Do existing Lime riders qualify/);
   const uber = await f.html('guide/uber/index.html');
