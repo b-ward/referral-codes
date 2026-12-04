@@ -84,6 +84,8 @@ Wrangler is a deployment utility, not a website runtime dependency. Do not deplo
 
 Connect the repo to Pages. Framework: None. Build: `npm run check && npm run build`. Output: `dist`. No functions. Set production environment variables as above; keep branch previews `INDEXABLE=false`.
 
+The production custom domain is `https://signup-sidekick.co.uk`. Set the production build variable `SITE_URL` to this origin, keep `BASE_PATH` empty and use `INDEXABLE=true`. A push to `main` triggers a fresh Git-connected deployment. After a domain change, verify that the deployed canonical tags and `/sitemap.xml` use the custom domain before resubmitting the sitemap to Search Console.
+
 ## GitHub Pages alternative
 
 Review GitHub Pages' restriction on sites primarily directed at facilitating commercial transactions before selecting it. A referral site earning rewards may be an awkward fit.
