@@ -132,12 +132,12 @@
     "mark": "f",
     "category": "Travel",
     "description": "For the scenic route, or just getting home.",
-    "intro": "Use this Forest invitation or code pi1pLj3a when joining. The shared message does not state the reward amount, so check what Forest offers you before taking a paid ride.",
-    "context": "Before your first journey, check the Forest app for the current referral instructions, service area and parking rules. The invitation will explain which sign-up or ride steps count towards the reward.",
+    "intro": "Use Forest referral code pi1pLj3a for 15 minutes of free ride time on an eligible new account. The supplied Forest app screenshot says you and the referrer each get 15 minutes when you take your first trip. Applies to Pay-As-You-Go rides only; the unlock fee still applies.",
+    "context": "The Forest Share my code screen supplied on 8 December 2026 shows code pi1pLj3a and 15 minutes of free ride time for both riders when the invited friend takes their first trip. Check the app for how the reward applies to your account, service area, parking rules and expiry before riding.",
     "steps": [
-      "Open the Forest invitation or copy pi1pLj3a from the referral panel. Check the current offer and who can use it.",
-      "Follow the referral instructions in Forest before starting a qualifying ride.",
-      "Check that the offer is visible in the app, along with any deadline or restrictions."
+      "Copy Forest referral code pi1pLj3a exactly, including capital letters.",
+      "Follow Forest’s referral instructions when joining and enter pi1pLj3a where the app asks for a referral code. You can also open the personal invitation on your phone.",
+      "Check the 15-minute reward and its conditions in the app before your first trip. It applies to Pay-As-You-Go rides only and the unlock fee still applies."
     ],
     "tip": "Check the parking map before setting off. Referral rewards do not replace the service’s riding and parking rules.",
     "sourceUrl": "https://www.forest.me/",
@@ -145,14 +145,16 @@
     "status": "active",
     "code": "pi1pLj3a",
     "referralUrl": "https://link.forest.me/referral/pi1pLj3a",
-    "reward": "Reward shown in the Forest app",
-    "eligibility": "For sign-ups using this invitation; check eligibility in Forest.",
+    "reward": "15 minutes free ride time",
+    "searchTitle": "Forest referral code: 15 free minutes – pi1pLj3a",
+    "searchDescription": "Use Forest referral code pi1pLj3a for the advertised 15-minute new-rider offer. See the app screenshot and first-trip conditions. Unlock fee applies.",
+    "eligibility": "New riders using this referral; reward tied to the first trip. Pay-As-You-Go only; unlock fee still applies.",
     "terms": [
-      "The personal invitation shared on 18 November 2026 advertises exclusive rewards, without specifying an amount.",
-      "No fixed cash value, ride time or discount is promised here. Check Forest’s invitation and app before signing up or riding.",
+      "The Forest app screenshot supplied on 8 December 2026 says the invited friend and referrer each get 15 minutes of free ride time when the friend takes their first trip.",
+      "Applies to Pay-As-You-Go rides only. The unlock fee still applies; the offer does not promise a completely free journey.",
       "Check any qualifying activity, expiry and location restrictions in the app. The invite has not been independently redeemed by this site."
     ],
-    "checkedAt": "2026-11-18",
+    "checkedAt": "2026-12-08",
     "expiresAt": "",
     "questions": [
       [
@@ -161,23 +163,41 @@
       ],
       [
         "What reward does the Forest code give?",
-        "The shared Forest invitation advertises exclusive sign-up rewards but does not specify an amount. Check the invitation and Forest app for the actual reward, eligible accounts, qualifying activity and expiry before signing up."
+        "The supplied Forest app screenshot confirms 15 minutes of free ride time for the invited friend and referrer when the friend takes their first trip. Use code pi1pLj3a. The offer applies to Pay-As-You-Go rides only and the unlock fee still applies. Check the app for account eligibility and expiry."
+      ],
+      [
+        "Where do I enter the Forest referral code?",
+        "Copy pi1pLj3a exactly and follow Forest’s referral instructions when joining. Enter it where the app asks for a referral code, or use the personal invitation link. The supplied screenshot shows the share-code screen, not the entry screen, so an exact menu path has not been confirmed."
+      ],
+      [
+        "When do the 15 free minutes appear?",
+        "The supplied Forest screenshot says both riders get 15 minutes of free ride time when the invited friend takes their first trip. It does not show the credit being applied or give a processing time. Check the reward and its timing in the app before riding."
+      ],
+      [
+        "Can existing Forest riders use this code?",
+        "This invitation is presented for an invited friend’s first trip. The supplied screenshot does not establish whether an existing account with no trips qualifies. Check eligibility in Forest before relying on the offer; do not assume previous riders qualify."
+      ],
+      [
+        "Does the Forest referral cover the unlock fee?",
+        "No. The supplied screenshot says the unlock fee still applies. The 15 minutes of free ride time apply to Pay-As-You-Go rides only. Check any additional charges and reward conditions in the app."
       ]
     ],
-    "rewardSummary": "The exact visitor reward is not publicly confirmed for this invitation. The app shows the reward and its conditions; no fixed number of free minutes is promised here.",
+    "rewardSummary": "Use Forest code pi1pLj3a. The supplied app screenshot advertises 15 minutes of free ride time for both riders when the invited friend takes their first trip. Pay-As-You-Go rides only; unlock fee still applies.",
+    "referrerReward": "15 minutes of free ride time when the invited friend takes their first trip. Pay-As-You-Go only; unlock fee still applies.",
+    "codeInstructions": "Copy pi1pLj3a exactly and enter it where Forest asks for a referral code during its sign-up or invitation flow. Check the reward in the app before riding.",
     "claim": {
-      "primary": "link",
+      "primary": "code",
       "label": "Open Forest invitation",
-      "method": "Link, with a code if requested",
-      "mobile": "Open the personal invitation on your phone and follow the app-download/sign-up route. If Forest asks for a referral code, paste pi1pLj3a exactly.",
-      "desktop": "The invitation redirects to Forest’s phone-download page. Scan this QR code to open the same personal invitation on your phone.",
-      "codeNote": "Use this code only where Forest asks for a referral code during its invitation flow.",
-      "check": "Confirm the actual reward in the app before riding. The amount was not stated in the shared message."
+      "method": "Use referral code pi1pLj3a when joining Forest",
+      "mobile": "Copy pi1pLj3a and enter it where Forest asks for a referral code during sign-up or the invitation flow. The personal invitation link is also available. Check the 15-minute offer before your first trip.",
+      "desktop": "Copy pi1pLj3a for use in the Forest app on your phone, or scan the QR code to open the personal invitation.",
+      "codeNote": "Forest referral code for the advertised 15-minute offer. Copy exactly, including capital letters. Pay-As-You-Go only; unlock fee still applies.",
+      "check": "Check the 15 minutes of free ride time, first-trip condition and expiry in Forest. The unlock fee still applies."
     },
     "research": {
-      "label": "Reward amount not confirmed",
-      "note": "The personal link was checked and redirects to Forest’s app-download handoff. A fixed referral allowance and exact in-app code-field location could not be confirmed from public provider information.",
-      "checkedAt": "2026-11-18"
+      "label": "15-minute offer and code shown in supplied app screenshot",
+      "note": "The owner-supplied Forest Share my code screenshot reviewed on 8 December 2026 shows pi1pLj3a and 15 minutes of free ride time for both riders when the invited friend takes their first trip. It specifies Pay-As-You-Go rides only and an unlock fee. This confirms the advertised invitation, not a tested redemption or the exact code-entry screen.",
+      "checkedAt": "2026-12-08"
     },
     "sources": [
       {
@@ -189,8 +209,15 @@
         "url": "https://help.forest.bike/en/"
       }
     ],
-    "modifiedAt": "2026-12-01",
-    "evidenceStatus": "reward-unconfirmed"
+    "modifiedAt": "2026-12-08",
+    "evidenceStatus": "invitation-reviewed",
+    "evidence": {
+      "file": "/evidence/forest-fifteen-minute-referral-2026-12-08.png",
+      "alt": "Forest Share my code screen showing pi1pLj3a and 15 free minutes for both riders after the friend’s first trip, Pay-As-You-Go only with unlock fee payable.",
+      "caption": "Forest app screenshot supplied on 8 December 2026. Code pi1pLj3a offers both riders 15 minutes of free ride time when the invited friend takes their first trip. Pay-As-You-Go only; unlock fee still applies. This shows the advertised offer, not a completed redemption.",
+      "width": 1080,
+      "height": 2424
+    }
   },
   {
     "slug": "voi",
@@ -198,12 +225,12 @@
     "mark": "voi",
     "category": "Travel",
     "description": "Make a little more of your local journeys.",
-    "intro": "This Voi invitation advertises a free ride when you join using the referral link. Open it on your phone and check Voi’s conditions, including any ride limit, before signing up.",
+    "intro": "Join Voi using this personal invitation to receive £2.50 in ride credits upon signing up. The supplied Voi app screenshot confirms the new-user credit; the separate £5 reward goes to the referrer after your first paid trip.",
     "context": "Check Voi’s app for local vehicle availability and the rules that apply to your account. Referral eligibility and reward conditions should be confirmed in the invitation before you start a ride.",
     "steps": [
       "Open the full Voi invitation on your phone.",
       "Follow the app handoff and referral-redemption instructions, then complete the required account steps.",
-      "Check the discount and its time/value limit in Voi before starting a paid ride."
+      "Check that the £2.50 ride credit is shown in Voi, along with its expiry and conditions, before starting a paid ride."
     ],
     "tip": "Use the offer in the area it is intended for. An invitation does not guarantee that vehicles are available in your location.",
     "sourceUrl": "https://www.voi.com/",
@@ -211,23 +238,24 @@
     "status": "active",
     "code": "",
     "referralUrl": "https://lqfa.adj.st/redeemReferral?adj_campaign=referral&adj_deep_link=https%3A%2F%2Fopen.voi.com%2FredeemReferral%3Fgiss%3DJQfJeHIcIfaNINPbOQJLLOJcMQaJNQbd&adj_label=JQfJeHIcIfaNINPbOQJLLOJcMQaJNQbd&adj_t=15ia4lhx&giss=JQfJeHIcIfaNINPbOQJLLOJcMQaJNQbd",
-    "reward": "Free ride; allowance shown in Voi",
+    "reward": "£2.50 in ride credits",
     "eligibility": "Join using the invitation; check account and location eligibility.",
     "terms": [
-      "The personal invitation shared on 18 November 2026 describes a free ride. It does not specify a time or monetary cap.",
-      "Check Voi’s invitation and app for the ride allowance, expiry, eligible locations and any qualifying activity. Do not assume the allowance covers a ride of any length.",
+      "The Voi app screenshot supplied on 8 December 2026 says the invited friend instantly receives £2.50 in credits upon signing up.",
+      "The referrer receives £5 in ride credits once the invited friend takes their first paid trip. This is separate from the new user’s £2.50 credit.",
+      "Check the credit’s expiry, eligible locations and other conditions in Voi. A £2.50 credit does not guarantee a completely free ride.",
       "Follow the referral link on your phone before joining. The invite has not been independently redeemed by this site."
     ],
-    "checkedAt": "2026-11-18",
+    "checkedAt": "2026-12-08",
     "expiresAt": "",
     "questions": [
       [
         "How is the Voi referral ride claimed?",
-        "Open the Voi invitation link on your phone and follow the sign-up instructions. The shared invitation describes a free ride, but does not state the allowance or expiry. Check those limits in Voi before riding."
+        "Open the Voi invitation link on your phone and follow the sign-up instructions. The supplied app screenshot says the invited friend instantly receives £2.50 in credits upon signing up. Confirm the credit, expiry and conditions in Voi before riding."
       ],
       [
         "Is the Voi referral ride unlimited?",
-        "An unlimited ride is not confirmed. The shared invitation does not specify a time or monetary cap. Check the allowance and conditions in Voi rather than assuming the offer covers any ride length."
+        "No. The advertised new-user reward is £2.50 in ride credits, not an unlimited free ride. Check the fare and credit conditions in Voi; you may need to pay any remaining cost."
       ],
       [
         "Is there a Voi code to copy?",
@@ -240,12 +268,12 @@
       "method": "Open the full referral link",
       "mobile": "Open this full invitation on your phone and follow Voi’s redemption instructions. Keep its referral parameters intact when moving to the app.",
       "desktop": "Scan the QR code to open the invitation on your phone. A desktop request may be sent to an app-store page; use the original invitation on the phone, not a copied final store URL.",
-      "check": "Check the ride allowance, expiry and discount in Voi before starting your ride."
+      "check": "Confirm that £2.50 in ride credits is shown in Voi, and check its expiry and conditions before riding."
     },
     "research": {
-      "label": "Free-ride invite; cap not confirmed",
-      "note": "The supplied message says “free ride”. The link was checked and hands off to the app store with referral attribution. No unlimited allowance or manually redeemable code was confirmed.",
-      "checkedAt": "2026-11-18"
+      "label": "£2.50 new-user credit shown in supplied app screenshot",
+      "note": "The owner-supplied Voi Invite friends screenshot reviewed on 8 December 2026 states £2.50 in credits for the invited friend upon signing up and £5 for the referrer after the friend’s first paid trip. This confirms the advertised offer, not a tested redemption. No manually redeemable code was supplied, so the original referral link remains the claim route.",
+      "checkedAt": "2026-12-08"
     },
     "sources": [
       {
@@ -257,8 +285,17 @@
         "url": "https://www.voi.com/help"
       }
     ],
-    "modifiedAt": "2026-12-01",
-    "evidenceStatus": "reward-unconfirmed"
+    "modifiedAt": "2026-12-08",
+    "evidenceStatus": "invitation-reviewed",
+    "rewardSummary": "The invited friend receives £2.50 in ride credits upon signing up through the referral. The referrer’s separate £5 credit requires the friend’s first paid trip. Check credit expiry and conditions in Voi.",
+    "referrerReward": "£5 in ride credits once the invited friend takes their first paid trip.",
+    "evidence": {
+      "file": "/evidence/voi-two-pound-fifty-referral-2026-12-08.png",
+      "alt": "Voi Invite friends screen stating £2.50 in credits for the invited friend upon signing up and £5 for the referrer after the friend’s first paid trip.",
+      "caption": "Voi app screenshot supplied on 8 December 2026. The new user receives £2.50 in credits upon signing up; the referrer receives £5 after the friend’s first paid trip. This shows the advertised offer, not a completed redemption.",
+      "width": 1080,
+      "height": 2424
+    }
   },
   {
     "slug": "uber",
@@ -451,7 +488,7 @@
         "url": "https://help.uber.com/ubereats/stores/article/how-do-i-apply-a-promo-code?nodeId=314c9325-abcc-48be-b137-9f392a3def4c"
       }
     ],
-    "modifiedAt": "2026-12-01",
+    "modifiedAt": "2026-12-08",
     "evidenceStatus": "invitation-reviewed"
   },
   {

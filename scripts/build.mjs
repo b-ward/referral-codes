@@ -33,7 +33,7 @@ export function validate(site, offers, now = new Date()) {
     if (!https(o.sourceUrl) || (o.referralUrl && !https(o.referralUrl))) throw new Error(`Invalid HTTPS URL for ${o.slug}.`);
     if (!Array.isArray(o.steps) || !o.steps.length || !Array.isArray(o.terms)) throw new Error(`Missing steps/terms for ${o.slug}.`);
     if (o.questions && (!Array.isArray(o.questions) || o.questions.some(q => !Array.isArray(q) || q.length !== 2 || q.some(value => typeof value !== 'string' || !value.trim())))) throw new Error(`Invalid questions for ${o.slug}.`);
-    for (const key of ['availabilityNote', 'rewardSummary', 'referrerReward', 'riskNote', 'market', 'shortName', 'codeInstructions']) if (o[key] !== undefined && (typeof o[key] !== 'string' || !o[key].trim())) throw new Error(`Invalid ${key} for ${o.slug}.`);
+    for (const key of ['availabilityNote', 'rewardSummary', 'referrerReward', 'riskNote', 'market', 'shortName', 'codeInstructions', 'searchTitle', 'searchDescription']) if (o[key] !== undefined && (typeof o[key] !== 'string' || !o[key].trim())) throw new Error(`Invalid ${key} for ${o.slug}.`);
     if (o.promotion && (!o.promotion.label || !o.promotion.description || !validDate(o.promotion.startsAt) || !validDate(o.promotion.endsAt) || o.promotion.startsAt > o.promotion.endsAt)) throw new Error(`Invalid promotion for ${o.slug}.`);
     if (o.evidenceStatus && !['invitation-reviewed', 'reward-unconfirmed', 'no-visitor-bonus', 'coupon-added'].includes(o.evidenceStatus)) throw new Error(`Invalid evidence status for ${o.slug}.`);
     if (o.modifiedAt && o.modifiedAt > now.toISOString().slice(0, 10)) throw new Error(`Future content modification date for ${o.slug}.`);

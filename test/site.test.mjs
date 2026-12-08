@@ -231,8 +231,17 @@ test('answer summaries explain link versus code and keep reward limits visible i
   const f = await fixture(t);
   const forest = await f.html('guide/forest/index.html');
   assert.match(forest, /The Forest referral code is pi1pLj3a/);
-  assert.match(forest, /<h1>Forest referral code<\/h1>/);
-  assert.match(forest, /does not specify an amount/);
+  assert.match(forest, /<h1>Forest referral code pi1pLj3a<\/h1>/);
+  assert.match(forest, /<title>Forest referral code: 15 free minutes – pi1pLj3a/);
+  assert.match(forest, /name="description" content="Use Forest referral code pi1pLj3a/);
+  assert.match(forest, /Where do I enter the Forest referral code/);
+  assert.match(forest, /exact menu path has not been confirmed/);
+  assert.match(forest, /Does the Forest referral cover the unlock fee/);
+  assert.match(forest, /Pay-As-You-Go/);
+  assert.match(forest, /unlock fee still applies/);
+  assert.match(forest, /src="\/evidence\/forest-fifteen-minute-referral-2026-12-08.png"/);
+  assert.match(forest, /button button-dark" data-copy="pi1pLj3a"/);
+  assert.doesNotMatch(forest, /amount not confirmed|does not specify an amount|coupon issued in owner/);
   const lime = await f.html('guide/lime/index.html');
   assert.match(lime, /The Lime referral code is RHF7BLB/);
   assert.match(lime, /£4 off a ride/);
@@ -241,6 +250,14 @@ test('answer summaries explain link versus code and keep reward limits visible i
   assert.match(uber, /first five rides, capped at £5 off each ride/);
   assert.match(uber, /Does this Uber referral work for Uber Eats/);
   assert.match(await f.html('guide/voi/index.html'), /Is the Voi referral ride unlimited/);
+  const voi = await f.html('guide/voi/index.html');
+  assert.match(voi, /£2.50 in ride credits/);
+  assert.match(voi, /£5 in ride credits once the invited friend takes their first paid trip/);
+  assert.match(voi, /src="\/evidence\/voi-two-pound-fifty-referral-2026-12-08.png"/);
+  assert.doesNotMatch(voi, /cap not confirmed|does not specify a time or monetary cap/);
+  const transport = await f.html('categories/transport/index.html');
+  assert.match(transport, /15 minutes/);
+  assert.match(transport, /£2.50/);
   assert.match(uber, /No fixed end date was supplied/);
 });
 
@@ -332,13 +349,21 @@ test('inactive public-sharing and UK crypto offers have explanations but no clai
 
 test('Lebara campaign disappears after its own deadline while the standard offer stays live', async t => {
   const lebara = offers.find(o => o.slug === 'lebara');
+  // Keep the historical campaign fixture independent of later offer reviews.
+  const campaignOffers = structuredClone(offers);
+  for (const offer of campaignOffers) {
+    for (const key of ['checkedAt', 'modifiedAt']) {
+      if (offer[key] > '2026-12-01') offer[key] = '2026-12-01';
+    }
+    if (offer.research.checkedAt > '2026-12-01') offer.research.checkedAt = '2026-12-01';
+  }
   assert.ok(currentPromotion(lebara, new Date('2026-12-01T23:59:59Z')));
   assert.equal(currentPromotion(lebara, new Date('2026-12-02T00:00:00Z')), null);
   const outDir = await mkdtemp(path.join(root, '.test-output', 'campaign-'));
   t.after(() => rm(outDir, { recursive: true, force: true }));
-  await build({ site: liveSite, offers, outDir, now: new Date('2026-12-01T12:00:00Z') });
+  await build({ site: liveSite, offers: campaignOffers, outDir, now: new Date('2026-12-01T12:00:00Z') });
   assert.match(await readFile(path.join(outDir, 'guide/lebara/index.html'), 'utf8'), /class="useful-note promotion"/);
-  await build({ site: liveSite, offers, outDir, now: new Date('2026-12-02T12:00:00Z') });
+  await build({ site: liveSite, offers: campaignOffers, outDir, now: new Date('2026-12-02T12:00:00Z') });
   const html = await readFile(path.join(outDir, 'guide/lebara/index.html'), 'utf8');
   assert.doesNotMatch(html, /class="useful-note promotion"|£2.50/);
   assert.match(html, /50% off the first 3 months/);

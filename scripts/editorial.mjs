@@ -23,7 +23,7 @@ export const practicalGuides = [
   ], examples: ['octopus-energy', 'lebara', 'wise'] }
 ];
 
-export const editorialModifiedAt = '2026-12-01';
+export const editorialModifiedAt = '2026-12-08';
 
 export function evidenceLabel(offer) {
   if (offer.evidenceStatus === 'coupon-added') return 'Code accepted; coupon issued in owner’s test';
@@ -48,8 +48,9 @@ export function renderEditorialPages({ page, site, visible, url, absolute, esc, 
   }
   for (const guide of practicalGuides) {
     const examples = visible.filter(o => guide.examples.includes(o.slug));
+    const exampleLabel = o => o.slug === 'forest' ? 'Forest referral code and 15-minute offer' : `${o.name}: ${o.reward}`;
     files.set(`learn/${guide.slug}/index.html`, page({ title: `${guide.title} | ${site.name}`, description: guide.description, route: `/learn/${guide.slug}/`,
-      body: `<div class="wrap prose"><p class="eyebrow">USING REFERRALS</p><h1>${esc(guide.title)}</h1><p class="lead">${esc(guide.description)}</p>${guide.sections.map(([title, text]) => `<h2>${esc(title)}</h2><p>${esc(text)}</p>`).join('')}<h2>Examples from the directory</h2><ul>${examples.map(o => `<li><a href="${url(`/guide/${o.slug}/`)}">${esc(o.name)}: ${esc(o.reward)}</a> — ${esc(o.claim.method)}</li>`).join('')}</ul><p>This guide explains how to read offers; the provider’s specific invitation and current terms take precedence. <a href="${url('/about/#how-we-check')}">Read the checking policy</a>.</p><p><a href="${url('/learn/')}">More help with referrals</a></p></div>`
+      body: `<div class="wrap prose"><p class="eyebrow">USING REFERRALS</p><h1>${esc(guide.title)}</h1><p class="lead">${esc(guide.description)}</p>${guide.sections.map(([title, text]) => `<h2>${esc(title)}</h2><p>${esc(text)}</p>`).join('')}<h2>Examples from the directory</h2><ul>${examples.map(o => `<li><a href="${url(`/guide/${o.slug}/`)}">${esc(exampleLabel(o))}</a> — ${esc(o.claim.method)}</li>`).join('')}</ul><p>This guide explains how to read offers; the provider’s specific invitation and current terms take precedence. <a href="${url('/about/#how-we-check')}">Read the checking policy</a>.</p><p><a href="${url('/learn/')}">More help with referrals</a></p></div>`
     }));
   }
   files.set('learn/index.html', page({ title: `How to use referral offers | ${site.name}`, description: 'Practical guides to referral links, promo codes, eligibility, costs and missing rewards.', route: '/learn/',

@@ -4,8 +4,8 @@ export function offerMetadata(offer, live) {
   const title = `${offer.name} referral code${!offer.market || offer.market === 'UK' ? ' UK' : ''}`;
   if (!live) return { title: `${title}: offer unavailable`, description: `${offer.name} referral guide. There is currently no live personal invitation on this page. Check back for a referral link, offer details and claim instructions.` };
   return {
-    title: `${title}: ${offer.evidenceStatus === 'coupon-added' ? `${offer.code} – ` : ''}${offer.reward}`,
-    description: `${offer.name} referral: ${offer.reward}. ${offer.eligibility} ${offer.code ? `Use code ${offer.code} or the invitation link.` : 'Get the personal invitation link and claim steps.'}`
+    title: offer.searchTitle || `${title}: ${offer.code && offer.claim.primary === 'code' ? `${offer.code} – ` : ''}${offer.reward}`,
+    description: offer.searchDescription || `${offer.name} referral: ${offer.reward}. ${offer.eligibility} ${offer.code ? `Use code ${offer.code} or the invitation link.` : 'Get the personal invitation link and claim steps.'}`
   };
 }
 

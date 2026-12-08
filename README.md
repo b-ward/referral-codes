@@ -25,6 +25,7 @@ Edit `content/offers.json`. The owner supplied invitations on 18 November 2026. 
 - `reward`, `eligibility`, `terms`: the actual invitation's reward, caps, requirements, fees and deadlines. Do not copy another person's offer.
 - `checkedAt`: the date invitation details were reviewed, not a rolling build date or proof of redemption.
 - `modifiedAt`: the date of the last meaningful guide content change, used for sitemap `lastmod` and Article `dateModified`. Update it when offer content or its shared guide template changes; do not update it just for a rebuild or confuse it with an offer check date.
+- `searchTitle` and `searchDescription`: optional editorial overrides for a live guide's search metadata. Keep the reward, code and conditions consistent with the visible guide. Unavailable guides always use the unavailable metadata instead.
 - `evidenceStatus`: `invitation-reviewed`, `reward-unconfirmed`, `no-visitor-bonus` or `coupon-added`. These labels describe the evidence: `coupon-added` means code acceptance and coupon issuance in an owner test, not a completed discounted ride or payout. Keep the detailed research notes and per-offer check dates current.
 - `reportEmail` in `content/site.json` is the explicitly approved public address for offer corrections. Report links open the visitor's email app; there is no new form backend.
 
@@ -34,7 +35,7 @@ The Food, Home and Money category pages use the same live offer data as the dire
 - `steps`, `context`, `tip`, `sourceUrl`: keep each guide specific and supported by the provider's information. Review against the actual invitation before launch.
 - `questions`: service-specific question/answer pairs rendered as readable HTML FAQs. Update these alongside the reward and terms so limits, eligibility and code instructions remain accurate.
 
-The main directory shows active offers in both preview and public builds. Preview has a separate unavailable-invitations section; paused/expired guide pages remain `noindex` and outside the sitemap, without claim buttons or QR handoffs. All 16 guide files are retained. Forest's reward amount and Voi's ride allowance are not publicly confirmed.
+The main directory shows active offers in both preview and public builds. Preview has a separate unavailable-invitations section; paused/expired guide pages remain `noindex` and outside the sitemap, without claim buttons or QR handoffs. All 16 guide files are retained. Owner-supplied screenshots reviewed on 8 December 2026 confirm Forest code `pi1pLj3a` and 15 minutes for both riders after the friend's first trip (Pay-As-You-Go only; unlock fee payable), and Voi's £2.50 new-user credit upon sign-up plus a separate £5 referrer credit after the friend's first paid trip. These are advertised offers, not tested redemptions. Forest uses the code-first claim panel; code-first guides include their code in the search title and heading.
 
 Categories are exactly **Travel, Money, Home and Food**. Each offer has a `claim` object with its primary action (`link` or `code`), label, method, phone instructions, desktop instructions and final reward check. These fields drive the guide and the directory's direct action. Copying uses the field belonging to the clicked button, including clipboard-denied fallback.
 
